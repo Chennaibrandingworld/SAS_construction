@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "title": "Sky Tower Commercial Complex",
+    "description": "A state-of-the-art 25-story commercial complex featuring modern architecture, sustainable design, and smart building technology. This landmark building sets new standards for commercial spaces with its innovative design and eco-friendly features.",
+    "location": "Downtown Business District",
+    "duration": "24 Months",
+    "status": "Completed",
+    "image": "/images/images.jpg",
+    "specs": [
+      "25 Floors | 350,000 sq.ft",
+      "LEED Platinum Certified",
+      "Smart Building Automation",
+      "Underground Parking - 500 slots",
+      "Green Roof & Solar Panels",
+      "Double-glazed Energy Efficient Windows",
+      "Advanced HVAC System",
+      "High-speed Elevators"
+    ],
+    "completionDate": "2023",
+    "client": "Global Real Estate Group"
+  },
+  {
+    "id": 2,
+    "title": "Urban Heights Residential Complex",
+    "description": "Luxury residential complex with premium amenities, panoramic views, and community-focused living spaces. Designed for modern urban living with attention to comfort, security, and lifestyle enhancement.",
+    "location": "Prime Residential Zone",
+    "duration": "30 Months",
+    "status": "Ongoing",
+    "image": "/images/images.jpg",
+    "specs": [
+      "150 Luxury Apartments",
+      "Swimming Pool & Gym",
+      "Landscaped Gardens",
+      "24/7 Security & CCTV",
+      "Children's Play Area",
+      "Club House & Party Hall",
+      "Rainwater Harvesting",
+      "Waste Management System"
+    ],
+    "completionDate": "2024",
+    "client": "Urban Developers Ltd"
+  },
+  {
+    "id": 3,
+    "title": "Industrial Logistics Park",
+    "description": "Modern industrial facility with advanced logistics, storage solutions, and efficient operational layout. Designed for maximum efficiency and productivity with state-of-the-art warehouse management systems.",
+    "location": "Industrial Corridor",
+    "duration": "18 Months",
+    "status": "Completed",
+    "image": "/images/images.jpg",
+    "specs": [
+      "100,000 sq.ft Warehouse",
+      "Advanced Logistics System",
+      "Climate Controlled Storage",
+      "Loading Docks - 20 bays",
+      "Fire Safety Certified",
+      "Automated Inventory Management",
+      "Heavy-duty Flooring",
+      "24/7 Power Backup"
+    ],
+    "completionDate": "2022",
+    "client": "National Logistics Corp"
+  },
+  {
+    "id": 4,
+    "title": "MediCare Hospital Extension",
+    "description": "State-of-the-art hospital extension with specialized medical facilities, advanced operation theaters, and patient care units. Built with medical-grade materials and infection control standards.",
+    "location": "Medical District",
+    "duration": "36 Months",
+    "status": "Completed",
+    "image": "/images/images.jpg",
+    "specs": [
+      "10 Operation Theaters",
+      "200 Patient Rooms",
+      "ICU & NICU Facilities",
+      "Medical Gas Pipeline System",
+      "Anti-bacterial Flooring",
+      "HEPA Filtered Ventilation",
+      "Earthquake Resistant Structure",
+      "Ambulance Bay & Helipad"
+    ],
+    "completionDate": "2023",
+    "client": "MediCare Group"
+  },
+  {
+    "id": 5,
+    "title": "EduWorld International School",
+    "description": "Modern educational campus with smart classrooms, science labs, sports facilities, and digital learning infrastructure. Designed to provide an inspiring environment for holistic education.",
+    "location": "Educational Hub",
+    "duration": "22 Months",
+    "status": "Ongoing",
+    "image": "/images/images.jpg",
+    "specs": [
+      "40 Smart Classrooms",
+      "Science & Computer Labs",
+      "Auditorium - 500 capacity",
+      "Sports Ground & Swimming Pool",
+      "Library & Resource Center",
+      "Disabled-friendly Infrastructure",
+      "Solar Power Generation",
+      "Rainwater Harvesting"
+    ],
+    "completionDate": "2024",
+    "client": "EduWorld Trust"
+  },
+  {
+    "id": 6,
+    "title": "RiverView Luxury Villas",
+    "description": "Exclusive gated community of luxury villas with private gardens, modern amenities, and scenic river views. Each villa is designed with premium finishes and custom architectural details.",
+    "location": "Riverside Estate",
+    "duration": "28 Months",
+    "status": "Completed",
+    "image": "/images/images.jpg",
+    "specs": [
+      "25 Luxury Villas",
+      "Private Gardens & Pools",
+      "Club House & Gym",
+      "24/7 Security Surveillance",
+      "Underground Power Lines",
+      "High-speed Internet Ready",
+      "Landscaped Common Areas",
+      "Visitor Parking & Guest Houses"
+    ],
+    "completionDate": "2023",
+    "client": "Luxury Living Developers"
+  },
+  {
+    "id": 7,
+    "title": "TechPark Office Complex",
+    "description": "Modern office complex designed for technology companies with flexible workspaces, high-speed connectivity, and collaborative environments. Features intelligent building systems and sustainable design.",
+    "location": "IT Park Zone",
+    "duration": "26 Months",
+    "status": "Ongoing",
+    "image": "/images/images.jpg",
+    "specs": [
+      "15 Floors | 250,000 sq.ft",
+      "Fiber Optic Ready",
+      "Data Center Facilities",
+      "Collaborative Workspaces",
+      "EV Charging Stations",
+      "Green Building Certified",
+      "Cafeteria & Food Court",
+      "Conference & Meeting Rooms"
+    ],
+    "completionDate": "2024",
+    "client": "TechSpace Developers"
+  },
+  {
+    "id": 8,
+    "title": "Metro Station Construction",
+    "description": "Underground metro station with modern passenger amenities, efficient crowd management systems, and integrated transportation facilities. Built with advanced tunneling technology.",
+    "location": "City Center",
+    "duration": "42 Months",
+    "status": "Completed",
+    "image": "/images/images.jpg",
+    "specs": [
+      "3 Underground Levels",
+      "Platform Screen Doors",
+      "Escalators & Elevators",
+      "Ticket Vending Systems",
+      "Public Announcement System",
+      "Surveillance & Security",
+      "Disabled Access Features",
+      "Fire & Emergency Systems"
+    ],
+    "completionDate": "2023",
+    "client": "City Metro Authority"
+  },
+  {
+    "id": 9,
+    "title": "Shopping Mall & Entertainment Center",
+    "description": "Multi-level shopping mall with retail spaces, food courts, entertainment zones, and parking facilities. Designed for optimal customer experience with modern amenities and attractive common areas.",
+    "location": "Commercial Hub",
+    "duration": "32 Months",
+    "status": "Ongoing",
+    "image": "/images/images.jpg",
+    "specs": [
+      "200+ Retail Stores",
+      "Food Court - 50 Outlets",
+      "Multiplex Cinema - 8 Screens",
+      "Amusement Arcade",
+      "Basement Parking - 1000 cars",
+      "Central Air Conditioning",
+      "Public Wi-Fi Zones",
+      "Children's Play Area"
+    ],
+    "completionDate": "2024",
+    "client": "Retail Developers Inc"
+  },
+  {
+    "id": 10,
+    "title": "Sports Stadium Renovation",
+    "description": "Complete renovation and modernization of existing sports stadium with upgraded seating, lighting, broadcasting facilities, and player amenities. Enhanced for international sporting events.",
+    "location": "Sports Complex Area",
+    "duration": "20 Months",
+    "status": "Completed",
+    "image": "/images/images.jpg",
+    "specs": [
+      "Capacity: 50,000 Seats",
+      "Flood Lighting System",
+      "Digital Scoreboards",
+      "VIP Lounges & Boxes",
+      "Media Center & Press Box",
+      "Player Changing Rooms",
+      "Medical & First Aid Center",
+      "Parking - 3000 vehicles"
+    ],
+    "completionDate": "2022",
+    "client": "State Sports Authority"
+  }
+]
