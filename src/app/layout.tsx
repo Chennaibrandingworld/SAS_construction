@@ -59,7 +59,7 @@ export async function generateMetadata(): Promise<Metadata> {
     console.error("Metadata fetch failed:", error);
     return {
       title: "SAS Constructions",
-      description: "Building Excellence, Crafting Legacies",
+      description: "Building Excellence",
     };
   }
 }
