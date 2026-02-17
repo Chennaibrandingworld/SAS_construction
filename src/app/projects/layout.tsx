@@ -8,7 +8,7 @@
 // export async function generateMetadata(): Promise<Metadata> {
 //   try {
 //     const res = await fetch(
-//       "https://sasconstructions.in/api/metadata/impact-stories/",
+//       "https://sasconstructions.in/api/api/metadata/impact-stories/",
 //       {
 //         next: { revalidate: 60 }, // ISR (revalidate every 60 sec)
 //       }
@@ -76,7 +76,7 @@ const inter = Inter({ subsets: ["latin"] });
 export async function generateMetadata(): Promise<Metadata> {
   try {
     const res = await fetch(
-      "https://sasconstructions.in/api/metadata/impact-stories/",
+      "https://sasconstructions.in/api/api/metadata/impact-stories/",
       {
         next: { revalidate: 60 }, // ISR (revalidate every 60 sec)
       },

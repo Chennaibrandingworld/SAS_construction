@@ -31,8 +31,8 @@ const ContactForm = ({ isCSRForm = false }) => {
     try {
       // Determine the API endpoint based on form type
       const apiUrl = isCSRForm
-        ? "https://sasconstructions.in/api/csr-enquiry/"
-        : "https://sasconstructions.in/api/contact/";
+        ? "https://sasconstructions.in/api/api/csr-enquiry/"
+        : "https://sasconstructions.in/api/api/contact/";
 
       // Prepare the data to send
       const payload = isCSRForm

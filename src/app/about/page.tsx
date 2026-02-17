@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -53,6 +52,7 @@ export default function AboutPage() {
                   <div className="w-full h-full flex items-center justify-center bg-gray-200">
                     <Image
                       src="/images/founder.jpg"
+                      alt="img"
                       width={500}
                       height={500}
                       className="w-full h-full object-cover"
@@ -73,15 +73,28 @@ export default function AboutPage() {
               </p>
 
               <p className="text-gray-600 mb-6 leading-relaxed">
-               SAS Constructions is a trusted and growing construction company committed to delivering high-quality residential, commercial, and infrastructure projects. 
-               With a strong focus on craftsmanship, safety, and customer satisfaction, we turn ideas into durable and elegant structures. Founded on the principles of quality, integrity, and reliability, SAS Constructions has successfully completed a wide range of projects, earning the trust of clients through consistent performance and timely delivery. 
-               Our experienced team of engineers, architects, and skilled professionals work collaboratively to ensure every project meets the highest industry standards.
+                SAS Constructions is a trusted and growing construction company
+                committed to delivering high-quality residential, commercial,
+                and infrastructure projects. With a strong focus on
+                craftsmanship, safety, and customer satisfaction, we turn ideas
+                into durable and elegant structures. Founded on the principles
+                of quality, integrity, and reliability, SAS Constructions has
+                successfully completed a wide range of projects, earning the
+                trust of clients through consistent performance and timely
+                delivery. Our experienced team of engineers, architects, and
+                skilled professionals work collaboratively to ensure every
+                project meets the highest industry standards.
               </p>
 
               <p className="text-gray-600 mb-8 leading-relaxed">
-                We believe that every structure we build reflects our commitment to excellence. 
-                From planning and design to execution and final delivery, we follow a transparent and systematic approach that ensures precision, cost efficiency, and long-term value.
-                At SAS Constructions,safety and sustainability are at the core of our operations. We adopt modern construction techniques, quality materials, and eco-friendly practices to create strong, safe, and sustainable spaces for the future.
+                We believe that every structure we build reflects our commitment
+                to excellence. From planning and design to execution and final
+                delivery, we follow a transparent and systematic approach that
+                ensures precision, cost efficiency, and long-term value. At SAS
+                Constructions,safety and sustainability are at the core of our
+                operations. We adopt modern construction techniques, quality
+                materials, and eco-friendly practices to create strong, safe,
+                and sustainable spaces for the future.
               </p>
 
               <div className="grid grid-cols-2 gap-4">
@@ -109,9 +122,15 @@ export default function AboutPage() {
                   Technical Excellence & Innovation:
                 </h4>
                 <p className="text-gray-600 mb-4 leading-relaxed">
-                  At SAS Constructions, technical excellence is driven by innovation, precision, and modern construction practices. 
-                  We leverage advanced engineering solutions, high-quality materials, and contemporary building technologies to deliver durable, efficient, and future-ready structures. 
-                  By continuously adopting innovative methods and sustainable practices, we ensure every project meets evolving industry standards while maintaining superior craftsmanship and long-term value.
+                  At SAS Constructions, technical excellence is driven by
+                  innovation, precision, and modern construction practices. We
+                  leverage advanced engineering solutions, high-quality
+                  materials, and contemporary building technologies to deliver
+                  durable, efficient, and future-ready structures. By
+                  continuously adopting innovative methods and sustainable
+                  practices, we ensure every project meets evolving industry
+                  standards while maintaining superior craftsmanship and
+                  long-term value.
                 </p>
                 <p className="text-gray-600 leading-relaxed">
                   Our technical expertise extends across multiple domains:
@@ -121,18 +140,20 @@ export default function AboutPage() {
                     <span className="text-orange-500 mr-2 mt-1">•</span>
                     <span className="text-gray-600">
                       Advanced structural engineering and design solutions
-                      </span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-orange-500 mr-2 mt-1">•</span>
-                    <span className="text-gray-600">
-                      Sustainable, eco-friendly, and energy-efficient construction practices
                     </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-orange-500 mr-2 mt-1">•</span>
                     <span className="text-gray-600">
-                      Smart building technologies and modern automation integration
+                      Sustainable, eco-friendly, and energy-efficient
+                      construction practices
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-orange-500 mr-2 mt-1">•</span>
+                    <span className="text-gray-600">
+                      Smart building technologies and modern automation
+                      integration
                     </span>
                   </li>
                 </ul>
@@ -145,8 +166,10 @@ export default function AboutPage() {
                   Project Management & Client Relations:
                 </h4>
                 <p className="text-gray-600 mb-4 leading-relaxed">
-                  At SAS Constructions, we deliver excellence through meticulous project management and a client-first approach, ensuring every project is completed on time, within budget, and to the highest quality standards. 
-                  Our approach guarantees:
+                  At SAS Constructions, we deliver excellence through meticulous
+                  project management and a client-first approach, ensuring every
+                  project is completed on time, within budget, and to the
+                  highest quality standards. Our approach guarantees:
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start">
@@ -169,7 +192,9 @@ export default function AboutPage() {
                   </li>
                 </ul>
                 <p className="text-gray-600 mt-4 leading-relaxed">
-                  Our commitment to quality and trust helps us build long-lasting relationships with our clients and partners, delivering exceptional results every time.
+                  Our commitment to quality and trust helps us build
+                  long-lasting relationships with our clients and partners,
+                  delivering exceptional results every time.
                 </p>
               </div>
             </div>
@@ -189,12 +214,11 @@ export default function AboutPage() {
                 Building Excellence Since 1999
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                SAS Constructions is a premier construction company
-                committed to delivering exceptional quality in residential,
-                commercial, and industrial projects. We believe that every
-                building tells a story, and we&apos;re dedicated to creating
-                structures that stand the test of time while exceeding client
-                expectations.
+                SAS Constructions is a premier construction company committed to
+                delivering exceptional quality in residential, commercial, and
+                industrial projects. We believe that every building tells a
+                story, and we&apos;re dedicated to creating structures that
+                stand the test of time while exceeding client expectations.
               </p>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                 With over{" "}
@@ -455,8 +479,8 @@ export default function AboutPage() {
               </h2>
               <div className="w-24 h-1 bg-white/50 mb-6"></div>
               <p className="text-xl mb-8 leading-relaxed">
-                At SAS Constructions, safety is our top priority. We
-                maintain a zero-accident policy through:
+                At SAS Constructions, safety is our top priority. We maintain a
+                zero-accident policy through:
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start">

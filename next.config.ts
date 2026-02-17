@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "ckipspvtltd.co.in",
+        hostname: "sasconstructions.in",
         port: "",
         pathname: "/api/media/**", // allow images from /api/media/
       },

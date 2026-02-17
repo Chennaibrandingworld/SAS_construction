@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] });
 export async function generateMetadata(): Promise<Metadata> {
   try {
     const res = await fetch(
-      "https://sasconstructions.in/api/metadata/contact-us/",
+      "https://sasconstructions.in/api/api/metadata/contact-us/",
       {
         next: { revalidate: 60 }, // ISR (revalidate every 60 sec)
       },

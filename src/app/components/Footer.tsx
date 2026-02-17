@@ -1,257 +1,3 @@
-// import Image from "next/image";
-// import Link from "next/link";
-// import {
-//   FaFacebookF,
-//   FaTwitter,
-//   FaInstagram,
-//   FaLinkedinIn,
-// } from "react-icons/fa";
-// const Footer = () => {
-//   return (
-//     <footer className="bg-gradient-to-b from-blue-900 to-purple-900 text-white pt-16 pb-8">
-//       <div className="container mx-auto px-4">
-//         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-//           {/* Company Info */}
-//           <div className="lg:col-span-1">
-//             <div className="flex items-center mb-6">
-//               <div className="relative mr-3">
-//                 <Image
-//                   src="/images/logo.jpg"
-//                   alt="CKIPS Private Limited Logo"
-//                   width={128} // Increased size
-//                   height={128} // Increased size
-//                   className="object-contain"
-//                   priority
-//                 />
-//               </div>
-//             </div>
-//             <p className="mb-6 text-blue-100 leading-relaxed">
-//               Empowering Education, Enabling Futures through innovative
-//               solutions and strategic partnerships.
-//             </p>
-//             <div className="space-y-2">
-//               <div className="flex items-center">
-//                 <div className="w-8 h-8 bg-blue-700 rounded-full flex items-center justify-center mr-3">
-//                   <span className="text-xs font-bold">15+</span>
-//                 </div>
-//                 <p className="text-blue-200">Years of Expertise</p>
-//               </div>
-//               <div className="flex items-center">
-//                 <div className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
-//                   <span className="text-xs font-bold">5+</span>
-//                 </div>
-//                 <p className="text-blue-200">Branches & Centers</p>
-//               </div>
-//             </div>
-//           </div>
-
-//           {/* Quick Links */}
-//           <div>
-//             <h4 className="text-lg font-semibold mb-6 relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-blue-500">
-//               Quick Links
-//             </h4>
-//             <ul className="space-y-3">
-//               {[
-//                 { href: "/", label: "Home" },
-//                 { href: "/aboutus", label: "About Us" },
-//                 { href: "/solutions", label: "Our Solutions" },
-//                 { href: "/csr", label: "CSR Partnership" },
-//               ].map((link) => (
-//                 <li key={link.href}>
-//                   <Link
-//                     href={link.href}
-//                     className="text-blue-100 hover:text-cyan-300 transition-all duration-300 flex items-center group"
-//                   >
-//                     <svg
-//                       className="w-3 h-3 mr-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-//                       fill="none"
-//                       stroke="currentColor"
-//                       viewBox="0 0 24 24"
-//                     >
-//                       <path
-//                         strokeLinecap="round"
-//                         strokeLinejoin="round"
-//                         strokeWidth="2"
-//                         d="M9 5l7 7-7 7"
-//                       ></path>
-//                     </svg>
-//                     {link.label}
-//                   </Link>
-//                 </li>
-//               ))}
-//             </ul>
-//           </div>
-
-//           {/* More Links */}
-//           <div>
-//             <h4 className="text-lg font-semibold mb-6 relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-blue-500">
-//               More Links
-//             </h4>
-//             <ul className="space-y-3">
-//               {[
-//                 { href: "/impact", label: "Impact & Stories" },
-//                 { href: "/contact", label: "Contact Us" },
-//                 { href: "#", label: "Privacy Policy" },
-//                 { href: "#", label: "Terms of Service" },
-//               ].map((link) => (
-//                 <li key={link.href + link.label}>
-//                   <Link
-//                     href={link.href}
-//                     className="text-blue-100 hover:text-cyan-300 transition-all duration-300 flex items-center group"
-//                   >
-//                     <svg
-//                       className="w-3 h-3 mr-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-//                       fill="none"
-//                       stroke="currentColor"
-//                       viewBox="0 0 24 24"
-//                     >
-//                       <path
-//                         strokeLinecap="round"
-//                         strokeLinejoin="round"
-//                         strokeWidth="2"
-//                         d="M9 5l7 7-7 7"
-//                       ></path>
-//                     </svg>
-//                     {link.label}
-//                   </Link>
-//                 </li>
-//               ))}
-//             </ul>
-//           </div>
-
-//           {/* Contact Info */}
-//           <div>
-//             <h4 className="text-lg font-semibold mb-6 relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-blue-500">
-//               Contact Info
-//             </h4>
-//             <div className="space-y-4">
-//               <div className="flex items-start">
-//                 <div className="bg-blue-700 p-2 rounded-lg mr-3 flex-shrink-0">
-//                   <svg
-//                     className="w-5 h-5"
-//                     fill="none"
-//                     stroke="currentColor"
-//                     viewBox="0 0 24 24"
-//                   >
-//                     <path
-//                       strokeLinecap="round"
-//                       strokeLinejoin="round"
-//                       strokeWidth="2"
-//                       d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-//                     ></path>
-//                   </svg>
-//                 </div>
-//                 <p className="text-blue-100">+91 9962547088</p>
-//               </div>
-//               <div className="flex items-start">
-//                 <div className="bg-blue-700 p-2 rounded-lg mr-3 flex-shrink-0">
-//                   <svg
-//                     className="w-5 h-5"
-//                     fill="none"
-//                     stroke="currentColor"
-//                     viewBox="0 0 24 24"
-//                   >
-//                     <path
-//                       strokeLinecap="round"
-//                       strokeLinejoin="round"
-//                       strokeWidth="2"
-//                       d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-//                     ></path>
-//                   </svg>
-//                 </div>
-//                 <p className="text-blue-100">
-//                   CKinovativepublicschool@gmail.com
-//                 </p>
-//               </div>
-//               <div className="flex items-start">
-//                 <div className="bg-blue-700 p-2 rounded-lg mr-3 flex-shrink-0">
-//                   <svg
-//                     className="w-5 h-5"
-//                     fill="none"
-//                     stroke="currentColor"
-//                     viewBox="0 0 24 24"
-//                   >
-//                     <path
-//                       strokeLinecap="round"
-//                       strokeLinejoin="round"
-//                       strokeWidth="2"
-//                       d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-//                     ></path>
-//                     <path
-//                       strokeLinecap="round"
-//                       strokeLinejoin="round"
-//                       strokeWidth="2"
-//                       d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-//                     ></path>
-//                   </svg>
-//                 </div>
-//                 <p className="text-blue-100">
-//                   No:15, Third street,Nandeeswarar Colony, Nandivaram
-//                   Guduvancheri
-//                 </p>
-//               </div>
-//             </div>
-
-//             {/* Social Media */}
-//             <div className="mt-6">
-//               <h5 className="text-md font-medium mb-3 text-blue-200">
-//                 Follow Us
-//               </h5>
-//               <div className="flex space-x-3">
-//                 {[
-//                   {
-//                     name: "Facebook",
-//                     icon: <FaFacebookF />,
-//                     color: "hover:text-blue-400",
-//                   },
-//                   {
-//                     name: "Twitter",
-//                     icon: <FaTwitter />,
-//                     color: "hover:text-cyan-400",
-//                   },
-//                   {
-//                     name: "Instagram",
-//                     icon: <FaInstagram />,
-//                     color: "hover:text-pink-400",
-//                   },
-//                   {
-//                     name: "LinkedIn",
-//                     icon: <FaLinkedinIn />,
-//                     color: "hover:text-blue-300",
-//                   },
-//                 ].map((social) => (
-//                   <a
-//                     key={social.name}
-//                     href="#"
-//                     className={`w-10 h-10 bg-blue-800 rounded-lg flex items-center justify-center transition-all duration-300 ${social.color} hover:bg-blue-700 hover:transform hover:-translate-y-1`}
-//                     aria-label={social.name}
-//                   >
-//                     <span className="font-medium text-sm">{social.icon}</span>
-//                   </a>
-//                 ))}
-//               </div>
-//             </div>
-//           </div>
-//         </div>
-
-//         {/* Bottom Section */}
-//         <div className="border-t border-blue-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-//           <p className="text-blue-200 text-sm mb-4 md:mb-0">
-//             © {new Date().getFullYear()} CKIPS PRIVATE LIMITED. All rights
-//             reserved.
-//           </p>
-//           <div className="text-blue-200 text-sm">
-//             <span>CIN: U80900MH2023PTC123456</span>
-//             <span className="mx-2">|</span>
-//             <span>GST: 27AABCU9605R1ZM</span>
-//           </div>
-//         </div>
-//       </div>
-//     </footer>
-//   );
-// };
-
-// export default Footer;
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -398,7 +144,6 @@ const Footer = () => {
                 </div>
                 <div>
                   <p className="text-gray-200 font-medium">+91 9943039193</p>
-                  
                 </div>
               </div>
               <div className="flex items-start">
@@ -406,10 +151,7 @@ const Footer = () => {
                   <FaEnvelope className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-gray-200">
-                    sasconstructions@gmail.com
-                  </p>
-                  
+                  <p className="text-gray-200">sasconstructions@gmail.com</p>
                 </div>
               </div>
               <div className="flex items-start">
@@ -417,10 +159,7 @@ const Footer = () => {
                   <FaMapMarkerAlt className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-gray-200">
-                    Pudukottai,India
-                  </p>
-                 
+                  <p className="text-gray-200">Pudukottai,India</p>
                 </div>
               </div>
             </div>
@@ -457,23 +196,25 @@ const Footer = () => {
                     name: "Facebook",
                     icon: <FaFacebookF />,
                     color: "hover:bg-blue-600",
+                    link: "https://www.facebook.com/share/18Lgqyq79X/",
                   },
-                  
+
                   {
                     name: "Instagram",
                     icon: <FaInstagram />,
                     color: "hover:bg-pink-600",
+                    link: "https://www.instagram.com/sas_constructions_?igsh=MzJmbDV4cjRiazJs",
                   },
-                  
                 ].map((social) => (
-                  <a
+                  <Link
                     key={social.name}
-                    href="#"
+                    href={social.link}
+                    target="_blank"
                     className={`w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center transition-all duration-300 ${social.color} hover:transform hover:-translate-y-1`}
                     aria-label={social.name}
                   >
                     <span className="text-white">{social.icon}</span>
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -527,14 +268,11 @@ const Footer = () => {
         {/* Bottom Section */}
         <div className="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-300 text-sm mb-4 md:mb-0">
-            © {new Date().getFullYear()} SAS Constructions. All rights
-            reserved.
+            © {new Date().getFullYear()} SAS Constructions. All rights reserved.
           </p>
           <div className="text-gray-300 text-sm text-center md:text-right">
             <p className="mb-2">Building Excellence Since 1999</p>
             <div className="flex flex-wrap justify-center md:justify-end gap-4">
-              
-              
               <span>GST Registered</span>
               <span className="hidden md:inline">|</span>
               <span>MSME Registered</span>

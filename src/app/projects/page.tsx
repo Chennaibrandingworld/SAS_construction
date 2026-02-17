@@ -33,7 +33,7 @@
 //     const fetchGalleryData = async () => {
 //       try {
 //         const response = await fetch(
-//           "https://sasconstructions.in/api/gallery/",
+//           "https://sasconstructions.in/api/api/gallery/",
 //         );
 //         const data = await response.json();
 //         setGalleryData(data);
@@ -46,7 +46,7 @@
 //     const fetchProjectsData = async () => {
 //       try {
 //         const response = await fetch(
-//           "https://sasconstructions.in/api/projects/",
+//           "https://sasconstructions.in/api/api/projects/",
 //         );
 //         const data = await response.json();
 //         setProjectsData(data);

@@ -18,9 +18,12 @@ const geistMono = Geist_Mono({
 // ✅ Dynamic Metadata from API
 export async function generateMetadata(): Promise<Metadata> {
   try {
-    const res = await fetch("https://sasconstructions.in/api/metadata/home/", {
-      next: { revalidate: 60 }, // cache for 60s (ISR)
-    });
+    const res = await fetch(
+      "https://sasconstructions.in/api/api/metadata/home/",
+      {
+        next: { revalidate: 60 }, // cache for 60s (ISR)
+      },
+    );
 
     const data = await res.json();
 

@@ -27,7 +27,7 @@ export default function GalleryPage() {
         setError(null);
 
         const response = await fetch(
-          "https://sasconstructions.in/api/gallery/",
+          "https://sasconstructions.in/api/api/gallery/",
           {
             headers: {
               Accept: "application/json",
@@ -47,37 +47,6 @@ export default function GalleryPage() {
       } catch (error) {
         console.error("Error fetching gallery data:", error);
         setError("Failed to load gallery images. Please try again later.");
-
-        // Fallback to sample data if API fails
-        const fallbackData: GalleryItem[] = [
-          {
-            id: 2,
-            name: "Ckips",
-            category: "school",
-            image:
-              "https://sasconstructions.in/api/media/gallery/SCHOOL_IMAGE._2webp.webp",
-          },
-          {
-            id: 3,
-            name: "Arun",
-            category: "student",
-            image: "https://sasconstructions.in/api/media/gallery/student.jpg",
-          },
-          {
-            id: 4,
-            name: "Teachers",
-            category: "training",
-            image: "https://sasconstructions.in/api/media/gallery/teachers.jpg",
-          },
-          {
-            id: 5,
-            name: "Buildings & Classrooms",
-            category: "infrastructure",
-            image:
-              "https://sasconstructions.in/api/media/gallery/Buildings__Classrooms.jpg",
-          },
-        ];
-        setGalleryData(fallbackData);
       } finally {
         setLoading(false);
       }
